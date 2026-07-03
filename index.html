@@ -117,7 +117,44 @@
           <p class="product-desc">Jedwabna lokówka nocna, która formuje delikatne fale bez użycia ciepła — dla włosów pełnych blasku.</p>
           <div class="product-footer">
             <span class="product-price">89 zł</span>
-            <a href="SHOPIFY_URL_LOKÓWKA" class="product-link">Kup teraz →</a>
+            <div id='product-component-1783113317589'></div>
+            <script type="text/javascript">
+            /*<![CDATA[*/
+            (function () {
+              var scriptURL = 'https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
+              if (window.ShopifyBuy) {
+                if (window.ShopifyBuy.UI) {
+                  ShopifyBuyInit();
+                } else {
+                  loadScript();
+                }
+              } else {
+                loadScript();
+              }
+              function loadScript() {
+                var script = document.createElement('script');
+                script.async = true;
+                script.src = scriptURL;
+                (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(script);
+                script.onload = ShopifyBuyInit;
+              }
+              function ShopifyBuyInit() {
+                var client = ShopifyBuy.buildClient({
+                  domain: 'xg1rkw-r1.myshopify.com',
+                  storefrontAccessToken: '6e986be00b5192102d8b462dc52a9ae2',
+                });
+                ShopifyBuy.UI.onReady(client).then(function (ui) {
+                  ui.createComponent('product', {
+                    id: '15911390970190',
+                    node: document.getElementById('product-component-1783113317589'),
+                    moneyFormat: '%7B%7Bamount_with_comma_separator%7D%7D%20z%C5%82',
+                    options: {"product":{"styles":{"product":{"@media (min-width: 601px)":{"max-width":"calc(25% - 20px)","margin-left":"20px","margin-bottom":"50px"}},"button":{":hover":{"background-color":"#b0686e"},"background-color":"#c4737a",":focus":{"background-color":"#b0686e"}}},"text":{"button":"Dodaj do koszyka"}},"cart":{"styles":{"button":{":hover":{"background-color":"#b0686e"},"background-color":"#c4737a",":focus":{"background-color":"#b0686e"}}},"text":{"title":"Koszyk","total":"Suma","empty":"Twój koszyk jest pusty.","notice":"Kody rabatowe i dostawa dodawane przy zamówieniu.","button":"Zamów"}},"toggle":{"styles":{"toggle":{"background-color":"#c4737a",":hover":{"background-color":"#b0686e"},":focus":{"background-color":"#b0686e"}}}}}
+                  });
+                });
+              }
+            })();
+            /*]]>*/
+            </script>
           </div>
         </div>
       </article>
